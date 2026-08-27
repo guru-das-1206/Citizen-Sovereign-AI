@@ -1,0 +1,8 @@
+flask
+pandas
+numpy
+openai-whisper
+langchain
+langchain-ollama
+sentence-transformers
+edge-tts
